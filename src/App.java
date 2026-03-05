@@ -1,0 +1,13 @@
+import javax.swing.*;
+
+public class App {
+    static void main(String[] args) {
+        SwingUtilities.invokeLater(new Runnable() {
+            @Override
+            public void run() {
+                new To_do_List().setVisible(true);
+            }
+        });
+
+    }
+}
