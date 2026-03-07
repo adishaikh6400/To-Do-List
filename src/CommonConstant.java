@@ -10,5 +10,10 @@ public class CommonConstant {
     //add task button config
     public static final Dimension ADDTASK_BUTTON_SIZE = new Dimension(GUI_SIZE.width,50);
 
+    public static final Dimension TASKFIELD_SIZE = new Dimension((int)(TASKPANEL_SIZE.width*0.80),50);
+
+    public static final Dimension CHECKBOX_SIZE = new Dimension((int)(TASKFIELD_SIZE.width*0.05),50);
+
+    public static final Dimension DELETE_BUTTON_SIZE = new Dimension((int)(TASKFIELD_SIZE.width*0.12),50);
 
 }
